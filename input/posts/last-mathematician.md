@@ -13,7 +13,7 @@ Well, I was not ambitious enough in my predictions on Mathematics for this year.
 This is the year of the end of Mathematics as we knew it. The field is forever changed. **Levent Alpöge** might leave his name in history as the last human mathematician who closed fields due to his access to frontier AI.
 
 
-My bet in January, [15.01.2026 - The year ahead - 2026 predictions - Eric Winnington](), is looking like I seriously underestimated the velocity. I already am marking that I was 100% correct in this prediction. 
+My bet in January, [15.01.2026 - The year ahead - 2026 predictions - Eric Winnington](https://ewinnington.github.io/posts/2026-predictions), is looking like I seriously underestimated the velocity. I already am marking that I was 100% correct in this prediction. 
 
 ---
 ## AI in Mathematics
