@@ -4,8 +4,35 @@
 	<title>Eric Winnington</title>
 	<link rel="self" href="http://ewinnington.github.io/" />
 	<rights>2026</rights>
-	<updated>2026-10-07T13:00:12Z</updated>
+	<updated>2026-12-08T08:49:47Z</updated>
 	<subtitle>A collection of thoughts, code and snippets.</subtitle>
+	<entry>
+		<id>http://ewinnington.github.io/posts/last-mathematician</id>
+		<title>The last mathematician</title>
+		<link href="http://ewinnington.github.io/posts/last-mathematician" />
+		<updated>2026-12-08T00:00:00Z</updated>
+		<content>&lt;h1 id="the-last-human-mathematician"&gt;08.12.2026 - The last human mathematician&lt;/h1&gt;
+&lt;p&gt;Well, I was not ambitious enough in my predictions on Mathematics for this year. &lt;strong&gt;Levent Alpöge&lt;/strong&gt; with the use of Claude (unreleased models) and an un-named collaborator, has announced that he has solutions to many of the most prominent problems in Number Theory (pending verification).&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://x.com/__alpoge__/status/2130080183470411888"&gt;levent on X: &amp;quot;a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude. 1. abc (over number fields, uniform, optimal to first order, Szpiro, …) 2. effective Roth (subspace, …) 3. effective Mordell (Shafarevich, …) 4. Vojta&amp;quot; / X&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;This is the year of the end of Mathematics as we knew it. The field is forever changed. &lt;strong&gt;Levent Alpöge&lt;/strong&gt; might leave his name in history as the last human mathematician who closed fields due to his access to frontier AI.&lt;/p&gt;
+&lt;p&gt;My bet in January, &lt;a href=""&gt;15.01.2026 - The year ahead - 2026 predictions - Eric Winnington&lt;/a&gt;, is looking like I seriously underestimated the velocity. I already am marking that I was 100% correct in this prediction.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h2 id="ai-in-mathematics"&gt;AI in Mathematics&lt;/h2&gt;
+&lt;p&gt;This year will see a massive acceleration of the trends of last year. &lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Erdos problems falling weekly - it has already started since December 2025. &lt;/li&gt;
+&lt;li&gt;Several long running math problems solved by AI or with AI credited as fundamental.  &lt;/li&gt;
+&lt;li&gt;Many boundary problems are tightened by AI research - to an extent that it's now the first way to approach these problems with brute force. &lt;/li&gt;
+&lt;li&gt;Significant progress (recognized by the community) or proof on one of the Clay institute Millennium problems : Birch and Swinnerton-Dyer conjecture, Hodge conjecture, Navier–Stokes existence and smoothness, P versus NP, Riemann hypothesis, Yang–Mills existence and mass gap. I expect it to be on Navier-Stokes, I do not expect P vs NP. &lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Why?&lt;/strong&gt; Many leading AI researchers are also leading Mathematicians - they have access to cutting edge models, one of the best proofs of progress is making progress in a field with long standing open problems that are recognized as hard. It's a perfect fit. Also with the massive advance in Lean / Coq modelling with LLMS, it is getting easier to prove larger and larger elements via Lean. &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Long term view:&lt;/strong&gt; Maths research will become humans thinking deeply about what type of problems to solve and where to search, then huge compute budgets are thrown at the field to canvas, search and prove statements.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Currently, &lt;a href="https://lefttosolve.com"&gt;Left To Solve&lt;/a&gt;, is re-rewriting most open problems as Lean definitions and solving many of them daily, Google Deepmind has published Lean repositories of all open mathematics by year going back to the beginning &lt;a href="https://github.com/google-deepmind/formal-papers"&gt;google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4&lt;/a&gt;, and many frontier problems are being solved by day.&lt;/p&gt;
+&lt;p&gt;This year, more than a decade of Maths research, nearly half a century of it, has landed in our laps. &lt;strong&gt;Next year, this type of formal proving is going to go on to be applied to every single field.&lt;/strong&gt;&lt;/p&gt;
+</content>
+		<summary>&lt;p&gt;Well, I was not ambitious enough in my predictions on Mathematics for this year. &lt;strong&gt;Levent Alpöge&lt;/strong&gt; with the use of Claude (unreleased models) and an un-named collaborator, has announced that he has solutions to many of the most prominent problems in Number Theory (pending verification).&lt;/p&gt;</summary>
+	</entry>
 	<entry>
 		<id>http://ewinnington.github.io/posts/MIRDP</id>
 		<title>Unbounded Integrality Gaps and Additive Hardness for the Skiving Stock Problem (MIRDP)</title>
@@ -2041,41 +2068,5 @@ tailscale up
 &lt;p&gt;I'll also look into Terraform + Ansible for a proxmox deployment, or the Packer LXC to make container templates, but that is for next time.&lt;/p&gt;
 </content>
 		<summary>&lt;p&gt;This is a Beelink MiniS12 with an Intel N95s.&lt;/p&gt;</summary>
-	</entry>
-	<entry>
-		<id>http://ewinnington.github.io/posts/network-vpn</id>
-		<title>Network planning and VPN</title>
-		<link href="http://ewinnington.github.io/posts/network-vpn" />
-		<updated>2023-04-20T18:40:00Z</updated>
-		<content>&lt;p&gt;I am in the process of setting up my homelab network between my two locations.&lt;/p&gt;
-&lt;p&gt;&lt;img src="/posts/images/network/network.png" class="img-fluid" width="100%" alt="Network" /&gt;&lt;/p&gt;
-&lt;h2 id="zone-z"&gt;Zone Z&lt;/h2&gt;
-&lt;p&gt;Z has a single fiber connection via Swisscom to internet.&lt;/p&gt;
-&lt;h3 id="inventory"&gt;Inventory&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;DeepThread is an AMD Threadripper 1920x running Windows 10.&lt;/li&gt;
-&lt;li&gt;Minis3 and Minis4 are the Beelink MiniS12 N95s running Ubuntu Server 23.04.&lt;/li&gt;
-&lt;li&gt;NAS is an an older QNAP TS-269L&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id="vpn"&gt;VPN&lt;/h3&gt;
-&lt;p&gt;With a L2TP VPN connection configured to allow remote access onto the network, so I can get Red (Surface Laptop) and Xr (iPhone) onto the network in case.&lt;/p&gt;
-&lt;h2 id="zone-n"&gt;Zone N&lt;/h2&gt;
-&lt;p&gt;N has two connections, a Starlink (v1 round) with only the powerbrick router and Sosh as a backup DSL provider (with an ADSL Router) both connected to a Ubiquity UDM-PRO-SE in Failover mode. Getting a VPN to N is a little more involved, since the UDM is behind a separate router on each WAN.&lt;/p&gt;
-&lt;h3 id="inventory-1"&gt;Inventory&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Minis1 is the Beelink MiniS12 N95s running Windows 11. Planned to Switch to Ubuntu 23.04, but enjoying it VESA mounted behind a screen in the office currently.&lt;/li&gt;
-&lt;li&gt;Minis2 is the Beelink MiniS12 N95s running Ubuntu Server 23.04. Currently rackmounted with the UDM-PRO.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id="vpn-1"&gt;VPN&lt;/h3&gt;
-&lt;p&gt;On the UDM-PRO, a VPN is configured with Ubiquity and I can use the iOS application WifiMan to access the network.
-On Minis2, a &lt;a href="https://github.com/cloudflare/cloudflared"&gt;cloudflared docker&lt;/a&gt; is running, reaching up to Cloudflare and providing an Zero trust tunnel to expose several dockerized websites hosted on it.&lt;/p&gt;
-&lt;h1 id="the-issue-at-hand"&gt;The issue at hand&lt;/h1&gt;
-&lt;p&gt;I would like the N Minis1 &amp;amp; Minis2 to be able to access the Z NAS, ideally with a relatively simple connection that I can leave running all the time, to be able to pull files from the NAS and ideally also access the NAS's front-end application from inside my N location. I could connect to the SwisscomVPN every time I do something that requires connectivity to the NAS, but I would really ideally like a more permanent solution where I make the Z NAS &amp;quot;visible&amp;quot; in the N network. Or go full and establish a site-to-site VPN and simply make the two areas N and Z communicate seamlessly while still having local connectivity.&lt;/p&gt;
-&lt;p&gt;Do you have any suggestions as to how best to accomplish this?&lt;/p&gt;
-&lt;h2 id="section"&gt;22.04.2023&lt;/h2&gt;
-&lt;p&gt;I now put a OpenVPN on the Qnap NAS to act as a S2S VPN. Not sure that will be the solution I keep for the long term but it works for now.&lt;/p&gt;
-&lt;p&gt;&lt;img src="/posts/images/network/network2.drawio.svg" class="img-fluid" width="100%" alt="Network" /&gt;&lt;/p&gt;
-</content>
-		<summary>&lt;p&gt;I am in the process of setting up my homelab network between my two locations.&lt;/p&gt;</summary>
 	</entry>
 </feed>

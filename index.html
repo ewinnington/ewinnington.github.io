@@ -95,6 +95,32 @@
 <div class="row">
     <div class="8u 12u$(medium)">
                 <div>
+                    <a href="/posts/last-mathematician">
+                        <h2>The last mathematician</h2>
+                    </a>
+                    <p>Posted on Tuesday, 8 December 2026</p>
+<h1 id="the-last-human-mathematician">08.12.2026 - The last human mathematician</h1>
+<p>Well, I was not ambitious enough in my predictions on Mathematics for this year. <strong>Levent Alpöge</strong> with the use of Claude (unreleased models) and an un-named collaborator, has announced that he has solutions to many of the most prominent problems in Number Theory (pending verification).</p>
+<p><a href="https://x.com/__alpoge__/status/2130080183470411888">levent on X: &quot;a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude. 1. abc (over number fields, uniform, optimal to first order, Szpiro, …) 2. effective Roth (subspace, …) 3. effective Mordell (Shafarevich, …) 4. Vojta&quot; / X</a></p>
+<p>This is the year of the end of Mathematics as we knew it. The field is forever changed. <strong>Levent Alpöge</strong> might leave his name in history as the last human mathematician who closed fields due to his access to frontier AI.</p>
+<p>My bet in January, <a href="">15.01.2026 - The year ahead - 2026 predictions - Eric Winnington</a>, is looking like I seriously underestimated the velocity. I already am marking that I was 100% correct in this prediction.</p>
+<hr />
+<h2 id="ai-in-mathematics">AI in Mathematics</h2>
+<p>This year will see a massive acceleration of the trends of last year. </p>
+<ul>
+<li>Erdos problems falling weekly - it has already started since December 2025. </li>
+<li>Several long running math problems solved by AI or with AI credited as fundamental.  </li>
+<li>Many boundary problems are tightened by AI research - to an extent that it's now the first way to approach these problems with brute force. </li>
+<li>Significant progress (recognized by the community) or proof on one of the Clay institute Millennium problems : Birch and Swinnerton-Dyer conjecture, Hodge conjecture, Navier–Stokes existence and smoothness, P versus NP, Riemann hypothesis, Yang–Mills existence and mass gap. I expect it to be on Navier-Stokes, I do not expect P vs NP. </li>
+</ul>
+<p><strong>Why?</strong> Many leading AI researchers are also leading Mathematicians - they have access to cutting edge models, one of the best proofs of progress is making progress in a field with long standing open problems that are recognized as hard. It's a perfect fit. Also with the massive advance in Lean / Coq modelling with LLMS, it is getting easier to prove larger and larger elements via Lean. </p>
+<p><strong>Long term view:</strong> Maths research will become humans thinking deeply about what type of problems to solve and where to search, then huge compute budgets are thrown at the field to canvas, search and prove statements.</p>
+<hr />
+<p>Currently, <a href="https://lefttosolve.com">Left To Solve</a>, is re-rewriting most open problems as Lean definitions and solving many of them daily, Google Deepmind has published Lean repositories of all open mathematics by year going back to the beginning <a href="https://github.com/google-deepmind/formal-papers">google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4</a>, and many frontier problems are being solved by day.</p>
+<p>This year, more than a decade of Maths research, nearly half a century of it, has landed in our laps. <strong>Next year, this type of formal proving is going to go on to be applied to every single field.</strong></p>
+						<hr>
+                </div>       
+                <div>
                     <a href="/posts/MIRDP">
                         <h2>Unbounded Integrality Gaps and Additive Hardness for the Skiving Stock Problem (MIRDP)</h2>
                     </a>
@@ -236,93 +262,6 @@ hl.monitor({ output = &quot;HDMI-A-1&quot;, mode = &quot;preferred&quot;, positi
 <p>Note: While updating this blog post, by asking the AI to make the image width 60%, the AI censored the text overflow with [...]. <em>Yet another case of unaligned AI</em>.</p>
 						<hr>
                 </div>       
-                <div>
-                    <a href="/posts/omarchy-hdmi-audio">
-                        <h2>Omarchy - Multi-monitor HDMI and Audio</h2>
-                    </a>
-                    <p>Posted on Thursday, 16 October 2025</p>
-<h1 id="configuring-multi-monitor-and-choosing-hdmi-sound-output-in-omarchy">Configuring multi-monitor and choosing HDMI sound output in Omarchy</h1>
-<p>I added a vertical monitor to my Omarchy desk. I have my BenQ horizontal and have added a Samsung as a vertical screen on the side.</p>
-<h2 id="video-setup">Video setup</h2>
-<p>Listing my monitors gives me the following:</p>
-<pre><code class="language-bash">hyprctl monitors
-
-Monitor HDMI-A-1 (ID 0):
-	3840x2160&#64;60.00000 at 0x0
-	description: Samsung Electric Company LS27A800U HNMW500048
-	make: Samsung Electric Company
-	model: LS27A800U
-	physical size (mm): 600x340
-	serial: -----------
-	active workspace: 1 (1)
-	special workspace: 0 ()
-	reserved: 0 26 0 0
-	scale: 1.50
-	transform: 1
-	focused: yes
-	dpmsStatus: 1
-	vrr: false
-	solitary: 0
-	solitaryBlockedBy: windowed mode,missing candidate
-	activelyTearing: false
-	tearingBlockedBy: next frame is not torn,user settings,missing candidate
-	directScanoutTo: 0
-	directScanoutBlockedBy: user settings,missing candidate
-	disabled: false
-	currentFormat: XRGB8888
-	mirrorOf: none
-	availableModes: 3840x2160&#64;60.00Hz ...
-
-Monitor HDMI-A-2 (ID 1):
-	3840x2160&#64;60.00100 at -2560x0
-	description: BNQ BenQ EL2870U TBK01026SL0
-	make: BNQ
-	model: BenQ EL2870U
-	physical size (mm): 620x340
-	serial: -----------
-	active workspace: 2 (2)
-	special workspace: 0 ()
-	reserved: 0 26 0 0
-	scale: 1.50
-	transform: 0
-	focused: no
-	dpmsStatus: 1
-	vrr: false
-	solitary: 0
-	solitaryBlockedBy: not opaque
-	activelyTearin#pactl list short sinks
-#pactl list cardsg: false
-	tearingBlockedBy: next frame is not torn,user settings,missing candidate
-	directScanoutTo: 0
-	directScanoutBlockedBy: user settings,missing candidate
-	disabled: false
-	currentFormat: XRGB8888
-	mirrorOf: none
-	availableModes: 3840x2160&#64;60.00Hz ...
-
-</code></pre>
-<p>I edited the monitors file to have <code>~/.config/hypr/monitors.conf</code></p>
-<pre><code class="language-bash">monitor=HDMI-A-2,preferred,auto-left,1.5
-monitor=HDMI-A-1,preferred,auto-right,1.5, transform, 1
-</code></pre>
-<p>so that the A-1 (Samsung) has the vertical transform. I might switch it to -1 and turn the monitor the other way, because I have less of a bezel on the top of the monitor, but this is the current setup. I'm still not sure which auto- command I need at minimum, but with these two commands - the screens align the way I want.</p>
-<h2 id="audio-setup">Audio setup</h2>
-<p>The next issue I have is that the audio output is connected from the back of the BenQ monitor to my speaker system, taking the audio along the HDMI channel. Sometimes, depending on which order the screens wake up, the audio output  switches to the Samsung. For the moment, I haven't yet fully figured out how to lock the audio output to a single HDMI output, so I have two scripts to run - checking which outputs where. I'll appreciate the help if someone has suggestions.</p>
-<p>I used these commands to list the cards and outputs:</p>
-<pre><code>pactl list short sinks
-pactl list cards
-</code></pre>
-<p>And depending on which screen woke up first, it's either running this one:</p>
-<pre><code>pactl set-card-profile alsa_card.pci-0000_00_1f.3 output:hdmi-stereo-extra1
-pactl set-default-sink alsa_output.pci-0000_00_1f.3.hdmi-stereo-extra1
-</code></pre>
-<p>or this one:</p>
-<pre><code>pactl set-card-profile alsa_card.pci-0000_00_1f.3 output:hdmi-stereo
-pactl set-default-sink alsa_output.pci-0000_00_1f.3.hdmi-stereo
-</code></pre>
-<p>I'm hoping to figure out how to pin the audio to the BenQ monitor soon.</p>
-						<hr>
-                </div>       
         <ul class="pager">
             <li class="previous">                
             </li>
@@ -335,14 +274,14 @@ pactl set-default-sink alsa_output.pci-0000_00_1f.3.hdmi-stereo
             <h5>Tags</h5>
             <ul class="actions small">
                     <li><a role="button" href="/tags/Migrated" class="button small">Migrated (38)</a></li>
+                    <li><a role="button" href="/tags/Thoughts" class="button small">Thoughts (13)</a></li>
                     <li><a role="button" href="/tags/Architecture" class="button small">Architecture (12)</a></li>
-                    <li><a role="button" href="/tags/Thoughts" class="button small">Thoughts (12)</a></li>
                     <li><a role="button" href="/tags/Database" class="button small">Database (11)</a></li>
                     <li><a role="button" href="/tags/CSharp" class="button small">CSharp (10)</a></li>
+                    <li><a role="button" href="/tags/Jupyter-notebook" class="button small">Jupyter notebook (7)</a></li>
                     <li><a role="button" href="/tags/Dotnet-try" class="button small">Dotnet try (7)</a></li>
                     <li><a role="button" href="/tags/Oracle" class="button small">Oracle (7)</a></li>
-                    <li><a role="button" href="/tags/Jupyter-notebook" class="button small">Jupyter notebook (7)</a></li>
-                    <li><a role="button" href="/tags/CommandLine" class="button small">CommandLine (4)</a></li>
+                    <li><a role="button" href="/tags/Omarchy" class="button small">Omarchy (4)</a></li>
                     <li><a role="button" href="/tags/R" class="button small">R (4)</a></li>
             </ul>
             <ul class="actions small">
@@ -351,10 +290,10 @@ pactl set-default-sink alsa_output.pci-0000_00_1f.3.hdmi-stereo
 
             <h5>Older Posts</h5>
             <ul>
+                    <li><a href="/posts/omarchy-hdmi-audio">Omarchy - Multi-monitor HDMI and Audio</a></li>
                     <li><a href="/posts/omarchy-brightness2">Omarchy - Integrating screen brightness via key binds</a></li>
                     <li><a href="/posts/omarchy-brightness">Omarchy - Setting screen brightness over HDMI by terminal</a></li>
                     <li><a href="/posts/MIQP">It&#x2019;s a proportional allocation - how hard can it be? Going from Water filling to QP</a></li>
-                    <li><a href="/posts/SimplePerf3">In-memory software design 2025 ? - from 40GB/s to 55GB/s</a></li>
             </ul>
                 <ul class="actions small">
                     <li><a href="/posts" class="button small">Archive &rarr;</a></li>
