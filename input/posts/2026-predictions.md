@@ -1,5 +1,5 @@
 Title: The year ahead - 2026 - predictions
-Published: 15/01/2025
+Published: 15/01/2026
 Tags: [Thoughts] 
 ---
 
