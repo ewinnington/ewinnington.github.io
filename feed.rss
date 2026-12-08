@@ -5,8 +5,8 @@
 		<link>http://ewinnington.github.io/</link>
 		<description>A collection of thoughts, code and snippets.</description>
 		<copyright>2026</copyright>
-		<pubDate>Tue, 08 Dec 2026 09:26:03 GMT</pubDate>
-		<lastBuildDate>Tue, 08 Dec 2026 09:26:03 GMT</lastBuildDate>
+		<pubDate>Tue, 08 Dec 2026 11:02:43 GMT</pubDate>
+		<lastBuildDate>Tue, 08 Dec 2026 11:02:43 GMT</lastBuildDate>
 		<item>
 			<title>The last mathematician</title>
 			<link>http://ewinnington.github.io/posts/last-mathematician</link>
@@ -180,6 +180,92 @@ hl.monitor({ output = &amp;quot;HDMI-A-1&amp;quot;, mode = &amp;quot;preferred&a
 </content:encoded>
 		</item>
 		<item>
+			<title>The year ahead - 2026 - predictions</title>
+			<link>http://ewinnington.github.io/posts/2026-predictions</link>
+			<description>&lt;p&gt;This year, I'm actually having trouble writing predictions, not for the reason that I don't see the road ahead, but for the reason that I think the road ahead does not look like one we will enjoy collectively as humans.&lt;/p&gt;</description>
+			<guid>http://ewinnington.github.io/posts/2026-predictions</guid>
+			<pubDate>Thu, 15 Jan 2026 00:00:00 GMT</pubDate>
+			<content:encoded>&lt;h1 id="the-year-ahead-2026-predictions"&gt;15.01.2026 - The year ahead - 2026 predictions&lt;/h1&gt;
+&lt;p&gt;This year, I'm actually having trouble writing predictions, not for the reason that I don't see the road ahead, but for the reason that I think the road ahead does not look like one we will enjoy collectively as humans.&lt;/p&gt;
+&lt;h1 id="ai"&gt;AI &lt;/h1&gt;
+&lt;h2 id="ai-in-mathematics"&gt;AI in Mathematics&lt;/h2&gt;
+&lt;p&gt;This year will see a massive acceleration of the trends of last year. &lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Erdos problems falling weekly - it has already started since December 2025. &lt;/li&gt;
+&lt;li&gt;Several long running math problems solved by AI or with AI credited as fundamental.  &lt;/li&gt;
+&lt;li&gt;Many boundary problems are tightened by AI research - to an extent that it's now the first way to approach these problems with brute force. &lt;/li&gt;
+&lt;li&gt;Significant progress (recognized by the community) or proof on one of the Clay institute Millennium problems : Birch and Swinnerton-Dyer conjecture, Hodge conjecture, Navier–Stokes existence and smoothness, P versus NP, Riemann hypothesis, Yang–Mills existence and mass gap. I expect it to be on Navier-Stokes, I do not expect P vs NP. &lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Why?&lt;/strong&gt; Many leading AI researchers are also leading Mathematicians - they have access to cutting edge models, one of the best proofs of progress is making progress in a field with long standing open problems that are recognized as hard. It's a perfect fit. Also with the massive advance in Lean / Coq modelling with LLMS, it is getting easier to prove larger and larger elements via Lean. &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Long term view:&lt;/strong&gt; Maths research will become humans thinking deeply about what type of problems to solve and where to search, then huge compute budgets are thrown at the field to canvas, search and prove statements.&lt;/p&gt;
+&lt;h2 id="ai-in-biology"&gt;AI in Biology&lt;/h2&gt;
+&lt;p&gt;This year we will have many announcements of AI in biological modelling of systems. Where AlphaFold 1 and 2 were predicting Protein structures, AlphaFold 3 predicting Protein complexes, we'll see one or more AI models improving the state of the art of Protein interactions. &lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;I expect an AlphaFold 4 or equivalent from Deepmind in 2026 that deal with Protein complexes interactions. &lt;/li&gt;
+&lt;li&gt;I expect one other company to bring out a state of the art competing model wither in Protein complexes or in interactions. &lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Why?&lt;/strong&gt; There is a huge appetite for this, biology is ripe for this - compute has massively increased, we've learned a lot about applied compute that accelerates this research. &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;What could happen?&lt;/strong&gt; If new models are not presented in 2026 at CASP 17 around April - then I expect this to happen early 2027. CASP might not happen due to American funding changes - this will push back labs announcing their research and then I expect the announcements by May 2027 latest.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Long term view:&lt;/strong&gt; Fully modelled biology is 2029-2030s, at least for simple organisms. This means we'll be able to efficiently search through the entire possible space of proteins and start discovering new, never seen in nature, proteins that are beneficial (De novo design) - we already have done this before but it is going to be super charged. &lt;/p&gt;
+&lt;h2 id="ai-in-video-audio"&gt;AI in Video / Audio &lt;/h2&gt;
+&lt;p&gt;By the end of the year: &lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;AI Video is commonly indistinguishable from video for short clips. &lt;/li&gt;
+&lt;li&gt;Longer form video is possible with consistent characters, up to movie length. &lt;/li&gt;
+&lt;li&gt;Audio generated in realtime, with custom voices, is no longer considered an achievement - it's the baseline. 
+&lt;ul&gt;
+&lt;li&gt;In particular, I think soon AI voices will be able to use Neuro-Linguistic Programming techniques to influence humans such as the &lt;strong&gt;Milton Model (Influential Language)&lt;/strong&gt;. This uses intentionally vague language, metaphors, and specific vocal emphasis (tonal variation and strategic pauses) to bypass the conscious mind and communicate suggestions at a deeper, unconscious level. By varying vocal pitch, pace, and pausing at key moments, the message becomes more impactful, allowing the unconscious mind to interpret and act on the suggestion in a personally meaningful way. *It's a way to hack humans via speech - it's also one of the way human vocal comics land their jokes. *&lt;/li&gt;
+&lt;li&gt;AI voice will become a highly effective persuasion and fraud amplifier through optimized prosody, personalization, and impersonation—often outperforming humans in specific contexts.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Video understanding becomes fully available. Walk through a space filming, then get a 3d model, ask questions about where objects were. This is hugely important for embodied robotics where AI models guide and decide the robot's interactions. &lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Why?&lt;/strong&gt; It's already nearly there, it just needs to be democratized and made available. World models are essential in training robots, so as world models improve, we get improved consistency for generative video worlds. &lt;/p&gt;
+&lt;h2 id="ai-in-robotics"&gt;AI in Robotics &lt;/h2&gt;
+&lt;p&gt;By the end of the year: &lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Several Axpo (single digits) employees have a humanoid robot at home. This mean at home humanoid robots are actually useful to some people - not just unitree robots &amp;quot;toys&amp;quot;. &lt;/li&gt;
+&lt;li&gt;The robot brigade of Ukraine is recognized not only as it's own unit (already is), but is widely seen as the way wars will be fought in the future. Shown by NATO position paper or Think Tanks position papers on future war. &lt;/li&gt;
+&lt;li&gt;Terrorism attacks are performed with unmanned UAV / UGV. Particularly political attacks and sabotage on energy industry. The knowledge and experience of the Russia / Ukraine conflict is now widely shared across the world and we see armies planning robotic brigades with human operators. &lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Why?&lt;/strong&gt; It's an acceleration of what we have already seen. &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;What could happen?&lt;/strong&gt; Supply issues constrain widespread availability. First models of Robots underperform expectations but early 2026 to late 2026 is a complete game changer in capabilities. &lt;/p&gt;
+&lt;h2 id="agents"&gt;Agents &lt;/h2&gt;
+&lt;p&gt;By the end of the year: &lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;You can file your taxes with the aid of an AI agent in March 2027, announced by the end of 2026. Either with a &amp;quot;local agent - OpenAI / Claude Browser&amp;quot; or with an agent that is running on the tax authority side. &lt;/li&gt;
+&lt;li&gt;Agentic Code generation becomes widespread and adopted.&lt;/li&gt;
+&lt;li&gt;Office tasks agents become available and actually useful for PM tasks (tracking, checking in, ...) by mid year - something with agency&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Why?&lt;/strong&gt; We have reached sufficient autonomy in time the AI models can work independently for these to happen. &lt;/p&gt;
+&lt;h2 id="computer-hardware"&gt;Computer Hardware &lt;/h2&gt;
+&lt;p&gt;Computer hardware inventory will experience significant squeezes by the end of the year as vendors exhaust their inventory. The current spikes on RAM (32GB DDR5  4x price since October 2025) and on Storage will cascade through the entire product chain. Even power supplies will start to spike in price as the whole industry is re-directing towards data center supply. Prices on computing (phones, computers, tablets) for consumers will rise 30-50% at least by end of year with significant stock limits. Robotics gets an explosion of new demand, but is limited by production capacity, same for self driving vehicles and drones. &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Why?&lt;/strong&gt; We already know that OpenAI booked 40% of the supply of RAM chips from the two major vendors, already Intel is warning of supply issues and inventory limits 9-12 months ahead, Samsung has had issues getting enough memory modules from their memory division to supply their phone division, Micron has stopped their to-consumer brand Crucial. The delay on production, slow ramps and long time commitments tell me that this is more or less locked in. &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;What could happen?&lt;/strong&gt; Any additional unforeseen disruption, earthquake in Asia's productions sites, Taiwan production issues due to Chinese interference, American sanctions around the world or worse American interventionism would all have negative effects for computer hardware pricing. &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Long term view:&lt;/strong&gt; I don't see the squeeze going back down before 2027-2028 when more fabs come online and the current glut of contracts are fulfilled - &lt;strong&gt;unless&lt;/strong&gt; OpenAI crashes and burns - releasing 30-40% of the world's RAM supply. &lt;/p&gt;
+&lt;h1 id="politics-world"&gt;Politics &amp;amp; World &lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;American interventionism triggers multiple world crises. &lt;/li&gt;
+&lt;li&gt;The American president's mental decline becomes impossible to deny by end 2026, meaning his administration must take measure to continue his policies (replacing him, propping him up as a leader but stepping him back from public view, ...) &lt;/li&gt;
+&lt;li&gt;The fall of two or more governments as geopolitics re-align due to the loss of:
+&lt;ul&gt;
+&lt;li&gt;Russia's backing - it no longer has the resources to keep backing countries. &lt;/li&gt;
+&lt;li&gt;Iran's backing - if it survives the current crisis, it won't have the resources to continue its external policies&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;A re-armement and serious considerations of War in the Western hemisphere - with a particular focus again on ground forces that are needed in a real conflict (vs air forces in a force projection / denial conflict). 
+&lt;ul&gt;
+&lt;li&gt;Artillery, Ground transports, Tanks - all with new short range air defense systems to deal with drones &lt;/li&gt;
+&lt;li&gt;Official &amp;quot;cope cages&amp;quot; being prepared for NATO equipment to help mitigate the danger from drone dropped munitions and kamikaze drones. &lt;/li&gt;
+&lt;li&gt;Military creating robot army branches based on Ukraine's learnings. &lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Why?&lt;/strong&gt; I see these already baked in now. &lt;/p&gt;
+&lt;p&gt;I wish all of us a better 2026 than the one I currently see. &lt;/p&gt;
+</content:encoded>
+		</item>
+		<item>
 			<title>Omarchy - Multi-monitor HDMI and Audio</title>
 			<link>http://ewinnington.github.io/posts/omarchy-hdmi-audio</link>
 			<description>&lt;p&gt;I added a vertical monitor to my Omarchy desk. I have my BenQ horizontal and have added a Samsung as a vertical screen on the side.&lt;/p&gt;</description>
@@ -265,6 +351,114 @@ pactl set-default-sink alsa_output.pci-0000_00_1f.3.hdmi-stereo-extra1
 pactl set-default-sink alsa_output.pci-0000_00_1f.3.hdmi-stereo
 &lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;I'm hoping to figure out how to pin the audio to the BenQ monitor soon.&lt;/p&gt;
+</content:encoded>
+		</item>
+		<item>
+			<title>Omarchy - Integrating screen brightness via key binds</title>
+			<link>http://ewinnington.github.io/posts/omarchy-brightness2</link>
+			<description>&lt;p&gt;As a follow-up to the previous entry on how to get the &lt;a href="https://ewinnington.github.io/posts/omarchy-brightness"&gt;brightness adapted by ddcutil&lt;/a&gt;, I actually asked &lt;a href="https://openai.com/codex/"&gt;OpenAI's Codex&lt;/a&gt; to wire it up in my keyboard bindings. Once it succeeded and get the osd wired up, I asked it to document the process. Here is the Codex generated documentation.&lt;/p&gt;</description>
+			<guid>http://ewinnington.github.io/posts/omarchy-brightness2</guid>
+			<pubDate>Wed, 10 Sep 2025 00:00:00 GMT</pubDate>
+			<content:encoded>&lt;h1 id="controlling-external-monitor-brightness-ddcci-in-hyprland-with-a-real-osd"&gt;Controlling External Monitor Brightness (DDC/CI) in Hyprland with a Real OSD&lt;/h1&gt;
+&lt;p&gt;As a follow-up to the previous entry on how to get the &lt;a href="https://ewinnington.github.io/posts/omarchy-brightness"&gt;brightness adapted by ddcutil&lt;/a&gt;, I actually asked &lt;a href="https://openai.com/codex/"&gt;OpenAI's Codex&lt;/a&gt; to wire it up in my keyboard bindings. Once it succeeded and get the osd wired up, I asked it to document the process. Here is the Codex generated documentation.&lt;/p&gt;
+&lt;p&gt;As a side note I created a small script to increase or decrease the brightness on the command line, that is executable.&lt;/p&gt;
+&lt;pre&gt;&lt;code class="language-bash"&gt;#!/bin/bash
+# brightness up/down script using ddcutil
+STEP=10
+case &amp;quot;$1&amp;quot; in
+  up)   ddcutil setvcp 10 +$STEP ;;
+  down) ddcutil setvcp 10 -$STEP ;;
+  get)  ddcutil getvcp 10 ;;
+  *)    echo &amp;quot;Usage: $0 {up|down|get}&amp;quot; ;;
+esac
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h1 id="openai-codex-steps-and-explanations"&gt;OpenAI Codex steps and explanations&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;Environment: Hyprland (Omarchy on Arch), SwayOSD, ddcutil&lt;/li&gt;
+&lt;li&gt;Goal: Make hardware brightness keys and Alt+F1/F2 control HDMI monitor brightness via DDC/CI, with a correct on-screen display (OSD).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="the-problem"&gt;The Problem&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Omarchy’s default media bindings show the OSD and call brightnessctl, which targets laptop backlights—not external HDMI displays.&lt;/li&gt;
+&lt;li&gt;My script ~/bin/hdmi-brightness already adjusts HDMI brightness using ddcutil, but Hyprland wasn’t calling it from brightness keys.&lt;/li&gt;
+&lt;li&gt;Bonus ask: show an OSD reflecting the real HDMI brightness level.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="solution-summary"&gt;Solution Summary&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Unbind default brightness keys.&lt;/li&gt;
+&lt;li&gt;Bind brightness keys and Alt+F1/F2 to the hdmi-brightness script.&lt;/li&gt;
+&lt;li&gt;After each adjustment, read the real brightness via ddcutil getvcp 10 and display an OSD using SwayOSD’s custom-progress mode.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="keybindings"&gt;Keybindings&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;File: ~/.config/hypr/bindings.conf&lt;/li&gt;
+&lt;li&gt;Unbind defaults:
+&lt;ul&gt;
+&lt;li&gt;unbind = , XF86MonBrightnessUp&lt;/li&gt;
+&lt;li&gt;unbind = , XF86MonBrightnessDown&lt;/li&gt;
+&lt;li&gt;unbind = ALT, XF86MonBrightnessUp&lt;/li&gt;
+&lt;li&gt;unbind = ALT, XF86MonBrightnessDown&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Bind to DDC/CI script + OSD:
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;bindeld = , XF86MonBrightnessUp, HDMI Brightness up, exec, bash -lc &amp;quot;~/bin/hdmi-brightness raise; read P R &amp;lt;&amp;lt;&amp;lt; $(ddcutil getvcp 10 2&amp;gt;/dev/null | awk 'BEGIN{FS=\&amp;quot;[=,]\&amp;quot;} /current value/ {cv=$2+0; mv=$4+0; if(mv&amp;lt;=0){p=0;r=0}else{p=int((cv*100+mv/2)/mv); r=cv/mv}; if(r&amp;lt;0) r=0; if(r&amp;gt;1) r=1; printf(\&amp;quot;%d %.2f\&amp;quot;, p, r)}'); $osdclient --custom-icon display-brightness --custom-progress-text \&amp;quot;Brightness: $P%\&amp;quot; --custom-progress \&amp;quot;$R\&amp;quot;&amp;quot;&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;bindeld = , XF86MonBrightnessDown, HDMI Brightness down, exec, bash -lc &amp;quot;~/bin/hdmi-brightness lower; read P R &amp;lt;&amp;lt;&amp;lt; $(ddcutil getvcp 10 2&amp;gt;/dev/null | awk 'BEGIN{FS=\&amp;quot;[=,]\&amp;quot;} /current value/ {cv=$2+0; mv=$4+0; if(mv&amp;lt;=0){p=0;r=0}else{p=int((cv*100+mv/2)/mv); r=cv/mv}; if(r&amp;lt;0) r=0; if(r&amp;gt;1) r=1; printf(\&amp;quot;%d %.2f\&amp;quot;, p, r)}'); $osdclient --custom-icon display-brightness --custom-progress-text \&amp;quot;Brightness: $P%\&amp;quot; --custom-progress \&amp;quot;$R\&amp;quot;&amp;quot;&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;bindeld = ALT, F2, HDMI Brightness up, exec, [same as above with raise]&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;bindeld = ALT, F1, HDMI Brightness down, exec, [same as above with lower]&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;$osdclient comes from Omarchy’s defaults and shows OSD on the focused monitor:
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;swayosd-client --monitor &amp;quot;$(hyprctl monitors -j | jq -r '.[] | select(.focused == true).name')&amp;quot;&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="osd-integration"&gt;OSD Integration&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;ddcutil getvcp 10 returns a line containing “current value” and “maximum value”.&lt;/li&gt;
+&lt;li&gt;We parse it to get:
+&lt;ul&gt;
+&lt;li&gt;P (percent, e.g., 72)&lt;/li&gt;
+&lt;li&gt;R (ratio 0.00–1.00 for a progress bar)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;SwayOSD’s --custom-progress shows a clean bar without changing any backlight devices:
+&lt;ul&gt;
+&lt;li&gt;--custom-progress &amp;quot;$R&amp;quot;&lt;/li&gt;
+&lt;li&gt;--custom-progress-text &amp;quot;Brightness: $P%&amp;quot;&lt;/li&gt;
+&lt;li&gt;--custom-icon display-brightness&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="testing"&gt;Testing&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Ensure the script is executable: chmod +x ~/bin/hdmi-brightness&lt;/li&gt;
+&lt;li&gt;Reload Hyprland: hyprctl reload&lt;/li&gt;
+&lt;li&gt;Press brightness keys and Alt+F1/F2:
+&lt;ul&gt;
+&lt;li&gt;External monitor brightness changes (DDC/CI)&lt;/li&gt;
+&lt;li&gt;OSD shows an accurate bar and percentage&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;If no OSD appears:
+&lt;ul&gt;
+&lt;li&gt;systemctl --user enable --now swayosd&lt;/li&gt;
+&lt;li&gt;Keep a window on the monitor you want the OSD (defaults to focused)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="troubleshooting"&gt;Troubleshooting&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;No brightness change: confirm ddcutil works (ddcutil detect, ddcutil getvcp 10), user in i2c group, and i2c-dev is loaded.&lt;/li&gt;
+&lt;li&gt;Different keycodes: use wev to check actual keysyms and update the binds accordingly.&lt;/li&gt;
+&lt;li&gt;OSD on the wrong output: we can pin $osdclient to a specific monitor name (e.g., --monitor &amp;quot;HDMI-A-1&amp;quot;).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="why-this-works"&gt;Why This Works&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;It replaces backlight-centric controls with DDC/CI, which external monitors use.&lt;/li&gt;
+&lt;li&gt;The OSD is decoupled from any system backlight and directly reflects DDC/CI state, so it’s always accurate.&lt;/li&gt;
+&lt;/ul&gt;
 </content:encoded>
 		</item>
 		<item>
@@ -435,114 +629,6 @@ VCP Features:
 &lt;/code&gt;&lt;/pre&gt;
 &lt;h2 id="next-steps"&gt;Next steps&lt;/h2&gt;
 &lt;p&gt;I need to figure out how to wire up these commands to the brightness up / down key commands on Omarchy - so I can control the brightness on the keyboard. Still not sure how to get that configuration working, since it doesn't work out of the box with my screen with the default tooling.&lt;/p&gt;
-</content:encoded>
-		</item>
-		<item>
-			<title>Omarchy - Integrating screen brightness via key binds</title>
-			<link>http://ewinnington.github.io/posts/omarchy-brightness2</link>
-			<description>&lt;p&gt;As a follow-up to the previous entry on how to get the &lt;a href="https://ewinnington.github.io/posts/omarchy-brightness"&gt;brightness adapted by ddcutil&lt;/a&gt;, I actually asked &lt;a href="https://openai.com/codex/"&gt;OpenAI's Codex&lt;/a&gt; to wire it up in my keyboard bindings. Once it succeeded and get the osd wired up, I asked it to document the process. Here is the Codex generated documentation.&lt;/p&gt;</description>
-			<guid>http://ewinnington.github.io/posts/omarchy-brightness2</guid>
-			<pubDate>Wed, 10 Sep 2025 00:00:00 GMT</pubDate>
-			<content:encoded>&lt;h1 id="controlling-external-monitor-brightness-ddcci-in-hyprland-with-a-real-osd"&gt;Controlling External Monitor Brightness (DDC/CI) in Hyprland with a Real OSD&lt;/h1&gt;
-&lt;p&gt;As a follow-up to the previous entry on how to get the &lt;a href="https://ewinnington.github.io/posts/omarchy-brightness"&gt;brightness adapted by ddcutil&lt;/a&gt;, I actually asked &lt;a href="https://openai.com/codex/"&gt;OpenAI's Codex&lt;/a&gt; to wire it up in my keyboard bindings. Once it succeeded and get the osd wired up, I asked it to document the process. Here is the Codex generated documentation.&lt;/p&gt;
-&lt;p&gt;As a side note I created a small script to increase or decrease the brightness on the command line, that is executable.&lt;/p&gt;
-&lt;pre&gt;&lt;code class="language-bash"&gt;#!/bin/bash
-# brightness up/down script using ddcutil
-STEP=10
-case &amp;quot;$1&amp;quot; in
-  up)   ddcutil setvcp 10 +$STEP ;;
-  down) ddcutil setvcp 10 -$STEP ;;
-  get)  ddcutil getvcp 10 ;;
-  *)    echo &amp;quot;Usage: $0 {up|down|get}&amp;quot; ;;
-esac
-&lt;/code&gt;&lt;/pre&gt;
-&lt;h1 id="openai-codex-steps-and-explanations"&gt;OpenAI Codex steps and explanations&lt;/h1&gt;
-&lt;ul&gt;
-&lt;li&gt;Environment: Hyprland (Omarchy on Arch), SwayOSD, ddcutil&lt;/li&gt;
-&lt;li&gt;Goal: Make hardware brightness keys and Alt+F1/F2 control HDMI monitor brightness via DDC/CI, with a correct on-screen display (OSD).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="the-problem"&gt;The Problem&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Omarchy’s default media bindings show the OSD and call brightnessctl, which targets laptop backlights—not external HDMI displays.&lt;/li&gt;
-&lt;li&gt;My script ~/bin/hdmi-brightness already adjusts HDMI brightness using ddcutil, but Hyprland wasn’t calling it from brightness keys.&lt;/li&gt;
-&lt;li&gt;Bonus ask: show an OSD reflecting the real HDMI brightness level.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="solution-summary"&gt;Solution Summary&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Unbind default brightness keys.&lt;/li&gt;
-&lt;li&gt;Bind brightness keys and Alt+F1/F2 to the hdmi-brightness script.&lt;/li&gt;
-&lt;li&gt;After each adjustment, read the real brightness via ddcutil getvcp 10 and display an OSD using SwayOSD’s custom-progress mode.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="keybindings"&gt;Keybindings&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;File: ~/.config/hypr/bindings.conf&lt;/li&gt;
-&lt;li&gt;Unbind defaults:
-&lt;ul&gt;
-&lt;li&gt;unbind = , XF86MonBrightnessUp&lt;/li&gt;
-&lt;li&gt;unbind = , XF86MonBrightnessDown&lt;/li&gt;
-&lt;li&gt;unbind = ALT, XF86MonBrightnessUp&lt;/li&gt;
-&lt;li&gt;unbind = ALT, XF86MonBrightnessDown&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;Bind to DDC/CI script + OSD:
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;bindeld = , XF86MonBrightnessUp, HDMI Brightness up, exec, bash -lc &amp;quot;~/bin/hdmi-brightness raise; read P R &amp;lt;&amp;lt;&amp;lt; $(ddcutil getvcp 10 2&amp;gt;/dev/null | awk 'BEGIN{FS=\&amp;quot;[=,]\&amp;quot;} /current value/ {cv=$2+0; mv=$4+0; if(mv&amp;lt;=0){p=0;r=0}else{p=int((cv*100+mv/2)/mv); r=cv/mv}; if(r&amp;lt;0) r=0; if(r&amp;gt;1) r=1; printf(\&amp;quot;%d %.2f\&amp;quot;, p, r)}'); $osdclient --custom-icon display-brightness --custom-progress-text \&amp;quot;Brightness: $P%\&amp;quot; --custom-progress \&amp;quot;$R\&amp;quot;&amp;quot;&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;bindeld = , XF86MonBrightnessDown, HDMI Brightness down, exec, bash -lc &amp;quot;~/bin/hdmi-brightness lower; read P R &amp;lt;&amp;lt;&amp;lt; $(ddcutil getvcp 10 2&amp;gt;/dev/null | awk 'BEGIN{FS=\&amp;quot;[=,]\&amp;quot;} /current value/ {cv=$2+0; mv=$4+0; if(mv&amp;lt;=0){p=0;r=0}else{p=int((cv*100+mv/2)/mv); r=cv/mv}; if(r&amp;lt;0) r=0; if(r&amp;gt;1) r=1; printf(\&amp;quot;%d %.2f\&amp;quot;, p, r)}'); $osdclient --custom-icon display-brightness --custom-progress-text \&amp;quot;Brightness: $P%\&amp;quot; --custom-progress \&amp;quot;$R\&amp;quot;&amp;quot;&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;bindeld = ALT, F2, HDMI Brightness up, exec, [same as above with raise]&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;bindeld = ALT, F1, HDMI Brightness down, exec, [same as above with lower]&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;$osdclient comes from Omarchy’s defaults and shows OSD on the focused monitor:
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;swayosd-client --monitor &amp;quot;$(hyprctl monitors -j | jq -r '.[] | select(.focused == true).name')&amp;quot;&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="osd-integration"&gt;OSD Integration&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;ddcutil getvcp 10 returns a line containing “current value” and “maximum value”.&lt;/li&gt;
-&lt;li&gt;We parse it to get:
-&lt;ul&gt;
-&lt;li&gt;P (percent, e.g., 72)&lt;/li&gt;
-&lt;li&gt;R (ratio 0.00–1.00 for a progress bar)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;SwayOSD’s --custom-progress shows a clean bar without changing any backlight devices:
-&lt;ul&gt;
-&lt;li&gt;--custom-progress &amp;quot;$R&amp;quot;&lt;/li&gt;
-&lt;li&gt;--custom-progress-text &amp;quot;Brightness: $P%&amp;quot;&lt;/li&gt;
-&lt;li&gt;--custom-icon display-brightness&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="testing"&gt;Testing&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Ensure the script is executable: chmod +x ~/bin/hdmi-brightness&lt;/li&gt;
-&lt;li&gt;Reload Hyprland: hyprctl reload&lt;/li&gt;
-&lt;li&gt;Press brightness keys and Alt+F1/F2:
-&lt;ul&gt;
-&lt;li&gt;External monitor brightness changes (DDC/CI)&lt;/li&gt;
-&lt;li&gt;OSD shows an accurate bar and percentage&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;If no OSD appears:
-&lt;ul&gt;
-&lt;li&gt;systemctl --user enable --now swayosd&lt;/li&gt;
-&lt;li&gt;Keep a window on the monitor you want the OSD (defaults to focused)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="troubleshooting"&gt;Troubleshooting&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;No brightness change: confirm ddcutil works (ddcutil detect, ddcutil getvcp 10), user in i2c group, and i2c-dev is loaded.&lt;/li&gt;
-&lt;li&gt;Different keycodes: use wev to check actual keysyms and update the binds accordingly.&lt;/li&gt;
-&lt;li&gt;OSD on the wrong output: we can pin $osdclient to a specific monitor name (e.g., --monitor &amp;quot;HDMI-A-1&amp;quot;).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="why-this-works"&gt;Why This Works&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;It replaces backlight-centric controls with DDC/CI, which external monitors use.&lt;/li&gt;
-&lt;li&gt;The OSD is decoupled from any system backlight and directly reflects DDC/CI state, so it’s always accurate.&lt;/li&gt;
-&lt;/ul&gt;
 </content:encoded>
 		</item>
 		<item>
@@ -1206,92 +1292,6 @@ Current bytes allocated:            9822202136 bytes
 &lt;p&gt;Data size (GB) / time (s) = bandwidth (GB/s) =&amp;gt; 9.8 GB / 0.241 s ≈ &lt;strong&gt;40.7 GB/s&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;My laptop has approx ~96 GB/s of memory bandwidth. I calculate it as follows: LPDDR5 at 6000 MT/s, 8 bytes, dual channel = 6000 * 8 * 2 =~ 96 GB/s. My laptop has less than half bandwidth of the HC family on Azure (AMD EPYC™ 7003-series CPU) using CPUs that were released in 2021. Still impressive for my laptop, but it shows you could do much better.&lt;/p&gt;
 &lt;p&gt;If I really needed to optimize, I would re-organise the data structures to improve the memory aligment as an initial step. With that, we should get closer to the theoretical bandwidth of the machine.&lt;/p&gt;
-</content:encoded>
-		</item>
-		<item>
-			<title>The year ahead - 2026 - predictions</title>
-			<link>http://ewinnington.github.io/posts/2026-predictions</link>
-			<description>&lt;p&gt;This year, I'm actually having trouble writing predictions, not for the reason that I don't see the road ahead, but for the reason that I think the road ahead does not look like one we will enjoy collectively as humans.&lt;/p&gt;</description>
-			<guid>http://ewinnington.github.io/posts/2026-predictions</guid>
-			<pubDate>Wed, 15 Jan 2025 00:00:00 GMT</pubDate>
-			<content:encoded>&lt;h1 id="the-year-ahead-2026-predictions"&gt;15.01.2026 - The year ahead - 2026 predictions&lt;/h1&gt;
-&lt;p&gt;This year, I'm actually having trouble writing predictions, not for the reason that I don't see the road ahead, but for the reason that I think the road ahead does not look like one we will enjoy collectively as humans.&lt;/p&gt;
-&lt;h1 id="ai"&gt;AI &lt;/h1&gt;
-&lt;h2 id="ai-in-mathematics"&gt;AI in Mathematics&lt;/h2&gt;
-&lt;p&gt;This year will see a massive acceleration of the trends of last year. &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Erdos problems falling weekly - it has already started since December 2025. &lt;/li&gt;
-&lt;li&gt;Several long running math problems solved by AI or with AI credited as fundamental.  &lt;/li&gt;
-&lt;li&gt;Many boundary problems are tightened by AI research - to an extent that it's now the first way to approach these problems with brute force. &lt;/li&gt;
-&lt;li&gt;Significant progress (recognized by the community) or proof on one of the Clay institute Millennium problems : Birch and Swinnerton-Dyer conjecture, Hodge conjecture, Navier–Stokes existence and smoothness, P versus NP, Riemann hypothesis, Yang–Mills existence and mass gap. I expect it to be on Navier-Stokes, I do not expect P vs NP. &lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Why?&lt;/strong&gt; Many leading AI researchers are also leading Mathematicians - they have access to cutting edge models, one of the best proofs of progress is making progress in a field with long standing open problems that are recognized as hard. It's a perfect fit. Also with the massive advance in Lean / Coq modelling with LLMS, it is getting easier to prove larger and larger elements via Lean. &lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Long term view:&lt;/strong&gt; Maths research will become humans thinking deeply about what type of problems to solve and where to search, then huge compute budgets are thrown at the field to canvas, search and prove statements.&lt;/p&gt;
-&lt;h2 id="ai-in-biology"&gt;AI in Biology&lt;/h2&gt;
-&lt;p&gt;This year we will have many announcements of AI in biological modelling of systems. Where AlphaFold 1 and 2 were predicting Protein structures, AlphaFold 3 predicting Protein complexes, we'll see one or more AI models improving the state of the art of Protein interactions. &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;I expect an AlphaFold 4 or equivalent from Deepmind in 2026 that deal with Protein complexes interactions. &lt;/li&gt;
-&lt;li&gt;I expect one other company to bring out a state of the art competing model wither in Protein complexes or in interactions. &lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Why?&lt;/strong&gt; There is a huge appetite for this, biology is ripe for this - compute has massively increased, we've learned a lot about applied compute that accelerates this research. &lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;What could happen?&lt;/strong&gt; If new models are not presented in 2026 at CASP 17 around April - then I expect this to happen early 2027. CASP might not happen due to American funding changes - this will push back labs announcing their research and then I expect the announcements by May 2027 latest.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Long term view:&lt;/strong&gt; Fully modelled biology is 2029-2030s, at least for simple organisms. This means we'll be able to efficiently search through the entire possible space of proteins and start discovering new, never seen in nature, proteins that are beneficial (De novo design) - we already have done this before but it is going to be super charged. &lt;/p&gt;
-&lt;h2 id="ai-in-video-audio"&gt;AI in Video / Audio &lt;/h2&gt;
-&lt;p&gt;By the end of the year: &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;AI Video is commonly indistinguishable from video for short clips. &lt;/li&gt;
-&lt;li&gt;Longer form video is possible with consistent characters, up to movie length. &lt;/li&gt;
-&lt;li&gt;Audio generated in realtime, with custom voices, is no longer considered an achievement - it's the baseline. 
-&lt;ul&gt;
-&lt;li&gt;In particular, I think soon AI voices will be able to use Neuro-Linguistic Programming techniques to influence humans such as the &lt;strong&gt;Milton Model (Influential Language)&lt;/strong&gt;. This uses intentionally vague language, metaphors, and specific vocal emphasis (tonal variation and strategic pauses) to bypass the conscious mind and communicate suggestions at a deeper, unconscious level. By varying vocal pitch, pace, and pausing at key moments, the message becomes more impactful, allowing the unconscious mind to interpret and act on the suggestion in a personally meaningful way. *It's a way to hack humans via speech - it's also one of the way human vocal comics land their jokes. *&lt;/li&gt;
-&lt;li&gt;AI voice will become a highly effective persuasion and fraud amplifier through optimized prosody, personalization, and impersonation—often outperforming humans in specific contexts.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;Video understanding becomes fully available. Walk through a space filming, then get a 3d model, ask questions about where objects were. This is hugely important for embodied robotics where AI models guide and decide the robot's interactions. &lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Why?&lt;/strong&gt; It's already nearly there, it just needs to be democratized and made available. World models are essential in training robots, so as world models improve, we get improved consistency for generative video worlds. &lt;/p&gt;
-&lt;h2 id="ai-in-robotics"&gt;AI in Robotics &lt;/h2&gt;
-&lt;p&gt;By the end of the year: &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Several Axpo (single digits) employees have a humanoid robot at home. This mean at home humanoid robots are actually useful to some people - not just unitree robots &amp;quot;toys&amp;quot;. &lt;/li&gt;
-&lt;li&gt;The robot brigade of Ukraine is recognized not only as it's own unit (already is), but is widely seen as the way wars will be fought in the future. Shown by NATO position paper or Think Tanks position papers on future war. &lt;/li&gt;
-&lt;li&gt;Terrorism attacks are performed with unmanned UAV / UGV. Particularly political attacks and sabotage on energy industry. The knowledge and experience of the Russia / Ukraine conflict is now widely shared across the world and we see armies planning robotic brigades with human operators. &lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Why?&lt;/strong&gt; It's an acceleration of what we have already seen. &lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;What could happen?&lt;/strong&gt; Supply issues constrain widespread availability. First models of Robots underperform expectations but early 2026 to late 2026 is a complete game changer in capabilities. &lt;/p&gt;
-&lt;h2 id="agents"&gt;Agents &lt;/h2&gt;
-&lt;p&gt;By the end of the year: &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;You can file your taxes with the aid of an AI agent in March 2027, announced by the end of 2026. Either with a &amp;quot;local agent - OpenAI / Claude Browser&amp;quot; or with an agent that is running on the tax authority side. &lt;/li&gt;
-&lt;li&gt;Agentic Code generation becomes widespread and adopted.&lt;/li&gt;
-&lt;li&gt;Office tasks agents become available and actually useful for PM tasks (tracking, checking in, ...) by mid year - something with agency&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Why?&lt;/strong&gt; We have reached sufficient autonomy in time the AI models can work independently for these to happen. &lt;/p&gt;
-&lt;h2 id="computer-hardware"&gt;Computer Hardware &lt;/h2&gt;
-&lt;p&gt;Computer hardware inventory will experience significant squeezes by the end of the year as vendors exhaust their inventory. The current spikes on RAM (32GB DDR5  4x price since October 2025) and on Storage will cascade through the entire product chain. Even power supplies will start to spike in price as the whole industry is re-directing towards data center supply. Prices on computing (phones, computers, tablets) for consumers will rise 30-50% at least by end of year with significant stock limits. Robotics gets an explosion of new demand, but is limited by production capacity, same for self driving vehicles and drones. &lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Why?&lt;/strong&gt; We already know that OpenAI booked 40% of the supply of RAM chips from the two major vendors, already Intel is warning of supply issues and inventory limits 9-12 months ahead, Samsung has had issues getting enough memory modules from their memory division to supply their phone division, Micron has stopped their to-consumer brand Crucial. The delay on production, slow ramps and long time commitments tell me that this is more or less locked in. &lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;What could happen?&lt;/strong&gt; Any additional unforeseen disruption, earthquake in Asia's productions sites, Taiwan production issues due to Chinese interference, American sanctions around the world or worse American interventionism would all have negative effects for computer hardware pricing. &lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Long term view:&lt;/strong&gt; I don't see the squeeze going back down before 2027-2028 when more fabs come online and the current glut of contracts are fulfilled - &lt;strong&gt;unless&lt;/strong&gt; OpenAI crashes and burns - releasing 30-40% of the world's RAM supply. &lt;/p&gt;
-&lt;h1 id="politics-world"&gt;Politics &amp;amp; World &lt;/h1&gt;
-&lt;ul&gt;
-&lt;li&gt;American interventionism triggers multiple world crises. &lt;/li&gt;
-&lt;li&gt;The American president's mental decline becomes impossible to deny by end 2026, meaning his administration must take measure to continue his policies (replacing him, propping him up as a leader but stepping him back from public view, ...) &lt;/li&gt;
-&lt;li&gt;The fall of two or more governments as geopolitics re-align due to the loss of:
-&lt;ul&gt;
-&lt;li&gt;Russia's backing - it no longer has the resources to keep backing countries. &lt;/li&gt;
-&lt;li&gt;Iran's backing - if it survives the current crisis, it won't have the resources to continue its external policies&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;A re-armement and serious considerations of War in the Western hemisphere - with a particular focus again on ground forces that are needed in a real conflict (vs air forces in a force projection / denial conflict). 
-&lt;ul&gt;
-&lt;li&gt;Artillery, Ground transports, Tanks - all with new short range air defense systems to deal with drones &lt;/li&gt;
-&lt;li&gt;Official &amp;quot;cope cages&amp;quot; being prepared for NATO equipment to help mitigate the danger from drone dropped munitions and kamikaze drones. &lt;/li&gt;
-&lt;li&gt;Military creating robot army branches based on Ukraine's learnings. &lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Why?&lt;/strong&gt; I see these already baked in now. &lt;/p&gt;
-&lt;p&gt;I wish all of us a better 2026 than the one I currently see. &lt;/p&gt;
 </content:encoded>
 		</item>
 		<item>
